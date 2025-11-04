@@ -1,0 +1,128 @@
+====================================
+Date: 2025-11-01 23:11:19
+Player: an vai gay
+Mode: Player vs Player
+Opponent: Player 2
+Result: an vai gay wins!
+====================================
+
+====================================
+Date: 2025-11-02 00:04:10
+Player: 123
+Mode: Player vs Computer
+Opponent: Computer
+Result: 123 wins!
+====================================
+
+====================================
+Date: 2025-11-02 13:47:57
+Player: 123
+Mode: Player vs Computer
+Opponent: Computer
+Result: Computer wins!
+====================================
+
+====================================
+Date: 2025-11-02 13:48:22
+Player: 1323
+Mode: Player vs Player
+Opponent: Player 2
+Result: 1323 wins!
+====================================
+
+====================================
+Date: 2025-11-02 15:26:37
+Player: player 2
+Mode: Player vs Player
+Opponent: player 2
+Result: player 2 wins!
+====================================
+
+====================================
+Date: 2025-11-02 15:43:43
+Player: 312
+Mode: Player vs Player
+Opponent: 
+Result:  wins!
+====================================
+
+====================================
+Date: 2025-11-02 15:43:47
+Player: 312
+Mode: Player vs Player
+Opponent: 
+Result:  wins!
+====================================
+
+====================================
+Date: 2025-11-02 15:44:14
+Player: 312
+Mode: Player vs Player
+Opponent: 
+Result:  wins!
+====================================
+
+====================================
+Date: 2025-11-02 15:45:18
+Player: 231
+Mode: Player vs Player
+Opponent: 231
+Result: 231 wins!
+====================================
+
+====================================
+Date: 2025-11-02 16:29:13
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: minhttrung wins!
+====================================
+
+====================================
+Date: 2025-11-04 20:48:21
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: cdcdc wins!
+====================================
+
+====================================
+Date: 2025-11-04 21:13:52
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: dfvvfevf wins!
+====================================
+
+====================================
+Date: 2025-11-04 21:47:28
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: fegvwae wins!
+====================================
+
+====================================
+Date: 2025-11-04 23:12:38
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: dvdscx wins!
+====================================
+
+====================================
+Date: 2025-11-04 23:13:30
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: rfvcdf wins!
+====================================
+
+====================================
+Date: 2025-11-04 23:15:38
+Player: 
+Mode: Player vs Computer
+Opponent: 
+Result: fvdffdv wins!
+====================================
+
